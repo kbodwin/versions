@@ -1,0 +1,17 @@
+---
+filters:
+  - versions
+
+execute:
+  eval: true
+title: SOLUTION
+---
+## Question 1
+
+What is 1+1?
+*Text that is outside of versioning appears in all versions!*
+
+```{r}
+# this will appear in all solution subversions
+1+1
+```
