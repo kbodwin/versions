@@ -34,6 +34,7 @@ This text appears only in version A.
 :::{.version-A .version-B}
 This text appears in both versions.
 :::
+
 ```
 
 You can also use code chunk options to mark code chunk versions, e.g.
@@ -54,6 +55,7 @@ or
 
 Naming versions with a `-` is automatically interpreted to mean a sub-version within that version.  For example,
 
+```
 ::: {.version-A}
 This text appears all sub-versions of version A.
 :::
@@ -61,12 +63,13 @@ This text appears all sub-versions of version A.
 :::{.version-A-solution}
 This text appears in only the "solution" sub-version of version A.
 :::
+```
 
 ### Version processing options
 
 By default, the new `.qmd` files will have the same name as the original source file.  They will be written to folders named for the versions, e.g., with the examples above your folder structure might look like:
 
-.
+```
 ├── assignment.qmd
 ├── A/
 │   ├── assignment.qmd
@@ -74,6 +77,7 @@ By default, the new `.qmd` files will have the same name as the original source 
 │       └── assignment.qmd
 └── B/
     └── assignment.qmd
+```
 
 You can use the YAML to override file names and file destination directories. You can also set `render: true` to have the `.qmd` be rendered.
 
@@ -94,7 +98,7 @@ versions:
 
 This would result in the file structure:
 
-.
+```
 ├── assignment.qmd
 ├── drafts/
 │   └── A/
@@ -102,6 +106,7 @@ This would result in the file structure:
 │       └── solution/
 │           ├── assignment-A-draft.qmd
 │           └── assignment-A-draft.html
+```
 
 ## Example
 
